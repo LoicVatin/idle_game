@@ -146,7 +146,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               return Container(
                 decoration: BoxDecoration(
                   image: DecorationImage(
-                    image: Image.asset('images/web_background.png').image,
+                    image: Image.asset('assets/images/web_background.png')
+                        .image,
                     repeat: ImageRepeat.repeat,
                     fit: BoxFit.none,
                   ),
