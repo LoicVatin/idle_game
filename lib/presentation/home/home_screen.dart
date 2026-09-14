@@ -12,6 +12,7 @@ import 'package:idle_game/utils/build_context_helper.dart';
 import 'package:idle_game/utils/logger_helper.dart';
 import 'package:idle_game/utils/shared_preferences_helper.dart';
 import 'package:idle_game/core/styles/app_colors.dart';
+import 'package:url_launcher/link.dart';
 
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
@@ -277,6 +278,38 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 context.text.warning_web_please_consider_mobile,
                 textAlign: TextAlign.center,
                 overflow: TextOverflow.ellipsis,
+              ),
+              Text.rich(
+                WidgetSpan(
+                  alignment: PlaceholderAlignment.baseline,
+                  baseline: TextBaseline.alphabetic,
+                  child: Link(
+                    uri: Uri.parse(
+                      'https://github.com/LoicVatin/idle_game/releases/tag/latest-master',
+                    ),
+                    target: LinkTarget.blank,
+                    builder: (context, followLink) => GestureDetector(
+                      onTap: () async {
+                        if (followLink != null) await followLink();
+                      },
+                      child: MouseRegion(
+                        cursor: SystemMouseCursors.click,
+                        child: Row(
+                          spacing: 8.0,
+                          children: [
+                            Icon(Icons.keyboard_arrow_right_outlined),
+                            Text(
+                              context.text.warning_web_mobile_version_android,
+                              textAlign: TextAlign.center,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                            Icon(Icons.keyboard_arrow_left_outlined),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
               ),
             ],
           ),

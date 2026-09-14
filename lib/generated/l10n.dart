@@ -353,6 +353,16 @@ class S {
       args: [],
     );
   }
+
+  /// `Click here for the Android version.\n(Currently only available as an APK).`
+  String get warning_web_mobile_version_android {
+    return Intl.message(
+      'Click here for the Android version.\n(Currently only available as an APK).',
+      name: 'warning_web_mobile_version_android',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

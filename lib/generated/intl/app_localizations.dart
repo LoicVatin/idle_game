@@ -285,6 +285,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This game is not intended to be played on a web browser.\nIf you want to play this game,\nplease consider using the mobile version.'**
   String get warning_web_please_consider_mobile;
+
+  /// No description provided for @warning_web_mobile_version_android.
+  ///
+  /// In en, this message translates to:
+  /// **'Click here for the Android version.\n(Currently only available as an APK).'**
+  String get warning_web_mobile_version_android;
 }
 
 class _AppLocalizationsDelegate

@@ -131,4 +131,8 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get warning_web_please_consider_mobile =>
       'This game is not intended to be played on a web browser.\nIf you want to play this game,\nplease consider using the mobile version.';
+
+  @override
+  String get warning_web_mobile_version_android =>
+      'Click here for the Android version.\n(Currently only available as an APK).';
 }

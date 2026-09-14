@@ -95,6 +95,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "upgrade_button": MessageLookupByLibrary.simpleMessage("Upgrade"),
     "upgrade_maxed_button": MessageLookupByLibrary.simpleMessage("Maxed out"),
+    "warning_web_mobile_version_android": MessageLookupByLibrary.simpleMessage(
+      "Click here for the Android version.\n(Currently only available as an APK).",
+    ),
     "warning_web_not_supported": MessageLookupByLibrary.simpleMessage(
       "This game is running on Flutter Flame,\nwhich is not fully supported on web.\nYou can consider this page as a preview of the game.",
     ),
