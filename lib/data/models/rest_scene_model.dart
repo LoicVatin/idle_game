@@ -16,12 +16,9 @@ class RestSceneModel extends SceneModel {
     super.spriteSheet,
     super.generationRateUpgradeCostType = ResourceType.food,
     super.active,
+    super.generationRateLevel = 1,
+    super.generationRateMaxLevel = 10,
     this.healthRegenPerSecond = 5,
     this.staminaRegenPerSecond = 10,
-  }) : super(
-         generationRatePerSecond: 0.1,
-         generationRateUpgradeAmount: 0.1,
-         generationRateLevel: 1,
-         generationRateMaxLevel: 10,
-       );
+  }) : super(generationRatePerSecond: 0.1, generationRateUpgradeAmount: 0.1);
 }

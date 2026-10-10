@@ -19,6 +19,8 @@ class EncounterSceneModel extends SceneModel {
     super.backgroundColor = Colors.green,
     super.spriteSheet,
     super.generationRateUpgradeCostType = ResourceType.wood,
+    super.generationRateLevel,
+    super.generationRateMaxLevel,
     super.active,
     this.encounterInterval = 25,
     this.encounterSpacing = 100,
